@@ -1,0 +1,8 @@
+time_zone: UTC
+tiles:
+  - tile: shot
+    name: Micra
+states:
+  sensor.la_marzocco_startzeit_des_bruhvorgangs:
+    state: "{now-27s}"
+    attributes: { device_class: timestamp }

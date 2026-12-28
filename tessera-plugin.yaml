@@ -1,0 +1,32 @@
+# Shot timer: the seconds of the espresso shot that runs now, counted on the screen itself from the moment the shot
+# started (Home Assistant's La Marzocco integration, "Brewing start time"). Home Assistant sends the start once and the
+# end once; every second between them is the screen's own.
+id: shot_timer
+version: 0.1.0
+api: "0.29"
+icon: timer-outline
+maintainer: local
+license: MIT
+stage: beta
+topics: [home]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 8
+
+permissions:
+  read_entities: ["{start}"]
+
+inputs:
+  - { id: start, kind: entity, domains: [sensor], scope: all, label: start, hint: start_hint }
+
+tiles:
+  - id: shot
+    name: tile_name
+    icon: timer-outline
+    sizes: { min: 1x1, max: 4x4, full: true }
+    memory: 500
+    example: tile_example
+
+settings:
+  - { key: shot_timer_wakes_screen, label: setting_wake, hint: setting_wake_hint }

@@ -1,0 +1,14 @@
+{
+  "_meta": { "name": "English" },
+  "screen": { "running": "Brewing", "last": "Last shot", "ready": "Ready" },
+  "app": {
+    "name": "Shot timer",
+    "summary": "The seconds of the running espresso shot, counted on the screen itself.",
+    "tile_name": "Shot timer",
+    "tile_example": "27 s, brewing",
+    "start": "Brewing start time",
+    "start_hint": "The timestamp sensor that holds the start while coffee runs, such as La Marzocco's Brewing start time.",
+    "setting_wake": "Wake the screen",
+    "setting_wake_hint": "A shot that starts lights a dimmed screen."
+  }
+}

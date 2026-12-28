@@ -1,0 +1,14 @@
+{
+  "_meta": { "name": "Deutsch" },
+  "screen": { "running": "Bezug läuft", "last": "Letzter Shot", "ready": "Bereit" },
+  "app": {
+    "name": "Shot-Timer",
+    "summary": "Die Sekunden des laufenden Espressobezugs, direkt auf dem Display gezählt.",
+    "tile_name": "Shot-Timer",
+    "tile_example": "27 s, Bezug läuft",
+    "start": "Startzeit des Brühvorgangs",
+    "start_hint": "Der Zeitstempel-Sensor, der während des Bezugs die Startzeit enthält, z. B. von La Marzocco.",
+    "setting_wake": "Display aufwecken",
+    "setting_wake_hint": "Ein startender Bezug weckt das gedimmte Display auf."
+  }
+}

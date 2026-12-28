@@ -1,0 +1,24 @@
+# What a screen gets when it takes this plugin. Tessera fills in START with the entity chosen when the plugin was added.
+defaults:
+  START: sensor.la_marzocco_startzeit_des_bruhvorgangs
+
+# Straight from Home Assistant over the screen's own API connection, whatever page is on the glass.
+text_sensor:
+  - platform: homeassistant
+    id: shot_timer_start
+    entity_id: ${START}
+    internal: true
+
+# Whether a shot lights a dimmed screen. Off until a person asks for it.
+switch:
+  - platform: template
+    id: shot_timer_wake
+    name: "Shot timer wakes screen"
+    icon: mdi:coffee
+    optimistic: true
+    restore_mode: RESTORE_DEFAULT_OFF
+    entity_category: config
+
+shot_timer:
+  start: shot_timer_start
+  wake: shot_timer_wake
